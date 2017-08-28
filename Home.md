@@ -2,7 +2,7 @@ Welcome to the docker-arcgis-enterprise wiki!
 
 I need to create a roadmap here and let people know what's going on!
 
-## #Goal #1: Make ESRI parts work. This means everything else at this point can be a big hack.
+## Goal #1: Make ESRI parts work. This means everything else at this point can be a big hack.
 Until I can get the ESRI components to run inside Docker and to have the components talk to
 each other, there is no point in polishing the hood ornament.
 
