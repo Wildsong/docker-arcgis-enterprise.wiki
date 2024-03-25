@@ -1,23 +1,22 @@
 Welcome to the docker-arcgis-enterprise wiki!
 
-I need to create a roadmap here and let people know what's going on!
+2024-03
 
-## Goal #1: Make ESRI parts work. This means everything else at this point can be a big hack.
-Until I can get the ESRI components to run inside Docker and to have the components talk to
-each other, there is no point in polishing the hood ornament.
+Right now I am concentrating on using ArcGIS Server in standalone mode.
 
-## Big problem #1: Components are not restartable!
-Each time I start a component, it has to be re-initialized. I persist files using Docker volumes, 
-but the components are hell-bent on fighting with me on this. Currently I have to DELETE all the files
-to make things work! Otherwise components whine about finding the files and refuse to start, let alone
-use them.
+I have added the ubuntu-server Docker so it's not a separate project anymore,
+and added Postgres and pgadmin, so it's all-in-one now. You can launch
+all the components with "docker compose up" or a subset if you want,
+but you don't need a separate database.
 
-## Big problem #2: Names
-Components want to talk to each other using hostnames, and I don't have a good way to get around this right now.
-So at the moment I have to have each component named in its command line (for example, portal is called "portal.arcgis.net" and I have to run my own DNS server that can deliver IP addresses based on the names.
+I am playing with the idea of using nginx as a reverse proxy instead of Web Adaptor,
+so in the current release there is no support for Web Adaptor anymore.
 
-That's 3 big problems, I think that's enough for now.
+All the "big problems" I had listed here are gone.
+Naming and networking issues are resolved.
+Data persistence works.
 
+ 
 
 
 
